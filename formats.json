@@ -1,0 +1,32 @@
+{
+ "instagram_feed": {
+   "width": 1080,
+   "height": 1080,
+   "safe_zone": { "top": 80, "bottom": 80, "left": 60, "right": 60 },
+   "component_name": "Overlay/Instagram Feed"
+ },
+ "instagram_story": {
+   "width": 1080,
+   "height": 1920,
+   "safe_zone": { "top": 200, "bottom": 300, "left": 60, "right": 60 },
+   "component_name": "Overlay/Instagram Story"
+ },
+ "instagram_reel": {
+   "width": 1080,
+   "height": 1920,
+   "safe_zone": { "top": 200, "bottom": 300, "left": 60, "right": 60 },
+   "component_name": "Overlay/Instagram Reel"
+ },
+ "facebook_post": {
+   "width": 1200,
+   "height": 630,
+   "safe_zone": { "top": 60, "bottom": 60, "left": 80, "right": 80 },
+   "component_name": "Overlay/Facebook Post"
+ },
+ "linkedin_post": {
+   "width": 1200,
+   "height": 627,
+   "safe_zone": { "top": 60, "bottom": 60, "left": 80, "right": 80 },
+   "component_name": "Overlay/LinkedIn Post"
+ }
+}
